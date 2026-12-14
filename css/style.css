@@ -9,3 +9,7 @@ body {
   color: cyan;
   font-family: sans-serif;
 }
+
+ul {
+  font-size: 24px; /* Adjusts both the link text and bullet size */
+}
